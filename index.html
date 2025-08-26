@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ピアノ選び、その先へ ― 電子ピアノとアコースティックピアノ、それぞれの世界を知り、活かすために ―</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        /* カスタムスタイル */
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #FDF8F2; /* 暖かみのある背景色 */
+            color: #4A4A4A;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-bg {
+            /* 親子がピアノに向かう画像 */
+            background-image: url('images/AdobeStock_1178153748.jpeg');
+            background-size: cover;
+            background-position: center;
+        }
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .card {
+            background-color: #FFFFFF;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .quote {
+            border-left: 4px solid #D2B48C; /* アクセントカラー */
+            background-color: #FAF5EF;
+        }
+        .analogy-box {
+            background-color: #EAE0D5;
+            border: 2px dashed #C6B8A7;
+        }
+        @media print {
+            /* 印刷時に不要な要素を非表示 */
+            footer {
+                display: none;
+            }
+            /* 印刷時のレイアウト調整 */
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .fade-in-section {
+                opacity: 1;
+                transform: translateY(0);
+            }
+            .card:hover {
+                transform: none;
+                box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            }
+        }
+    </style>
+</head>
+<body class="leading-relaxed">
+
+    <!-- ヘッダーセクション -->
+    <header class="hero-bg text-white">
+        <div class="bg-black bg-opacity-50 min-h-screen flex flex-col justify-center items-center text-center p-8">
+            <div class="fade-in-section is-visible">
+                <!-- 子供の手の画像 -->
+                <img src="images/AdobeStock_445655841.jpeg" alt="ピアノの鍵盤に置かれた子供の小さな手" class="w-24 h-24 md:w-32 md:h-32 mx-auto rounded-full mb-6 border-4 border-white shadow-lg object-cover">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">ピアノ選び、その先へ</h1>
+                <p class="text-lg md:text-2xl max-w-3xl mx-auto">― 電子ピアノとアコースティックピアノ、それぞれの世界を知り、活かすために ―</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-16 md:py-24">
+        
+        <!-- はじめに -->
+        <section class="max-w-4xl mx-auto text-center mb-20 md:mb-32 fade-in-section">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-800">はじめに</h2>
+            <p class="text-lg mb-4">お子さまが鍵盤に向かい、一生懸命に音を紡ぐ姿は、ご家庭にとってかけがえのない宝物です。<br>ピアノが電子であれアコースティックであれ、その存在はすでにお子さまへの素晴らしい贈り物です。</p>
+            <p class="text-lg">このガイドは「どちらが優れているか」を決めるものではありません。それぞれの特性を理解し、<strong class="text-[#A0522D]">今ある楽器をどう活かすか</strong>、そして<strong class="text-[#A0522D]">将来どのように選択していくか</strong>を考えるためのものです。</p>
+        </section>
+
+        <!-- 第1章 二つのピアノの違い -->
+        <section class="mb-20 md:mb-32 fade-in-section">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">第1章：二つのピアノの違いを理解する</h2>
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-start">
+                <!-- アコースティックピアノ -->
+                <div class="card p-8">
+                    <!-- グランドピアノ内部の画像 -->
+                    <img src="images/503HW55013.JPG" alt="グランドピアノの内部構造（ハンマーと弦）" class="w-full h-48 object-cover rounded-lg mb-6">
+                    <h3 class="text-2xl font-bold mb-4">🎹 アコースティックピアノ</h3>
+                    <ul class="space-y-3 list-disc list-inside text-gray-600">
+                        <li><strong>構造と音:</strong> 弦とハンマー、響板が生み出す自然の響き。倍音が空間全体に広がり、耳と心を育てます。</li>
+                        <li><strong>タッチと表現力:</strong> 指先のわずかな力加減が音色に直結。繊細な表現力が身につきます。</li>
+                        <li><strong>長期的価値:</strong> 調律などの手間はかかりますが、50年以上使える「一生もの」の資産価値があります。</li>
+                    </ul>
+                    <div class="quote mt-6 p-4 rounded-lg">
+                        <p class="font-bold">👩‍👧 家庭の声</p>
+                        <p class="text-gray-700 italic">「娘が“ママ、今の音きれいにできたよ”と嬉しそうに言ったとき、アコースティックにして良かったと感じました。自分で工夫しながら音を探す姿を見るのは感動的です。」</p>
+                    </div>
+                </div>
+                <!-- 電子ピアノ -->
+                <div class="card p-8">
+                    <!-- ヘッドホンで練習する子供の画像 -->
+                    <img src="images/004.jpg" alt="ヘッドホンをつけて楽しそうに電子ピアノを弾く子供" class="w-full h-48 object-cover rounded-lg mb-6">
+                    <h3 class="text-2xl font-bold mb-4">🎹 電子ピアノ</h3>
+                    <ul class="space-y-3 list-disc list-inside text-gray-600">
+                        <li><strong>構造と音:</strong> サンプリング音源をスピーカーやヘッドホンで再生。安定した音質がいつでも得られます。</li>
+                        <li><strong>機能性:</strong> 録音、メトロノーム、多彩な音色で練習を楽しくサポートします。</li>
+                        <li><strong>生活適応:</strong> コンパクトで音量調整可能。夜でも練習できる安心感があります。</li>
+                    </ul>
+                    <div class="quote mt-6 p-4 rounded-lg">
+                        <p class="font-bold">👩‍👦 家庭の声</p>
+                        <p class="text-gray-700 italic">「マンションなので、ヘッドホンで弾けるのは本当に助かります。息子は録音した自分の演奏を聴いて“ここ違う！”と気づけるようになり、成長を実感できています。」</p>
+                    </div>
+                </div>
+            </div>
+            <!-- 例え話 -->
+            <div class="analogy-box mt-12 p-6 rounded-lg text-center fade-in-section">
+                <h4 class="text-xl font-bold mb-2">👉 身近なもので例えるなら…</h4>
+                <p class="text-lg">アコースティックピアノは<strong class="text-orange-700">「薪ストーブ」🔥</strong>、電子ピアノは<strong class="text-blue-500">「エアコン」❄️</strong>。</p>
+                <p class="text-gray-700 mt-2 max-w-2xl mx-auto">薪ストーブは手間がかかるけれど、炎のゆらぎや体全体を包む温もりが格別。エアコンはスイッチひとつで快適さを得られます。どちらも「暖まる」けれど、得られる<strong class="underline decoration-wavy decoration-[#A0522D]">体験の質</strong>が違うのです。</p>
+            </div>
+        </section>
+
+        <!-- 第2章 今あるピアノをどう活かすか -->
+        <section class="mb-20 md:mb-32 fade-in-section">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">第2章：今あるピアノをどう活かすか</h2>
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- 電子ピアノの活かし方 -->
+                <div class="order-2 lg:order-1">
+                    <h3 class="text-2xl font-bold mb-4">電子ピアノの活かし方</h3>
+                    <div class="bg-white p-6 rounded-lg shadow-sm mb-4">
+                        <h4 class="font-bold text-lg mb-2 text-green-700">利点</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">🎧 <span class="ml-2">ヘッドホンで時間を選ばず練習できる</span></li>
+                            <li class="flex items-start">⏺️ <span class="ml-2">録音機能で「弾けているつもり」を客観的に確認できる</span></li>
+                            <li class="flex items-start">🥁 <span class="ml-2">リズム機能や多彩な音色で、飽きずに楽しく続けられる</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-red-50 p-6 rounded-lg border border-red-200">
+                        <h4 class="font-bold text-lg mb-2 text-red-700">注意点</h4>
+                        <p>音量を小さくしすぎると、力任せの弾き方でも大きな音が出てしまい、正しいタッチが育ちにくくなります。その結果、アコースティックピアノを弾いた時に「音が乱暴に響いてしまう」ことも。<br><strong class="underline">ヘッドホンの音量は、実際のピアノの音量に近づけることが大切です。</strong></p>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <!-- 夜の練習風景の画像 -->
+                    <img src="images/5E7849FA-5BE2-4915-8CA2-E1EA427233C5.jpeg" alt="「夜だし近所に迷惑かな…」と心配するお母さん。子どもがヘッドホンをつけて「大丈夫！」と笑顔で報告するシーン" class="rounded-xl shadow-lg w-full">
+                </div>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-12 items-center mt-16">
+                <!-- アコースティックピアノの活かし方 -->
+                <div>
+                    <!-- 響きに耳を澄ませる子供の画像 -->
+                     <img src="images/001pianooyako.jpg" alt="娘が「ママ、今日は悲しい音にできたよ」と弾いてみせる。音で気持ちを表現する姿に親が感動するシーン" class="rounded-xl shadow-lg w-full">
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">アコースティックピアノの活かし方</h3>
+                    <div class="bg-white p-6 rounded-lg shadow-sm mb-4">
+                        <h4 class="font-bold text-lg mb-2 text-green-700">利点</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">🎼 <span class="ml-2">響きを全身で感じながら表現を磨ける</span></li>
+                            <li class="flex items-start">👆 <span class="ml-2">指先の力加減がダイレクトに音に反映される</span></li>
+                            <li class="flex items-start">🎶 <span class="ml-2">ペダルを使いながら音の深みを探れる</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-yellow-50 p-6 rounded-lg border border-yellow-200">
+                        <h4 class="font-bold text-lg mb-2 text-yellow-700">注意点</h4>
+                        <p>騒音や定期的な調律費用が課題になる場合があります。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第3章 わが家に合ったピアノを選ぶ指針 -->
+        <section class="mb-20 md:mb-32 fade-in-section">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">第3章：わが家に合ったピアノを選ぶ指針</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- 住環境 -->
+                <div class="card text-center p-8 flex flex-col">
+                    <div class="text-5xl mb-4">🏡</div>
+                    <h3 class="text-xl font-bold mb-2">住環境から考える</h3>
+                    <p class="text-gray-600">マンションやアパートなら電子ピアノ、戸建てや防音可能ならアコースティックピアノも選択肢に。</p>
+                    <div class="mt-auto pt-4 border-t border-gray-200 mt-4">
+                        <p class="text-gray-500 text-sm italic">
+                            <span class="font-bold not-italic text-base">💡 たとえるなら…</span><br>
+                            「賃貸マンションの台所で炭火焼きは難しいけれど、IHなら安全に使える」。ピアノも環境に合った選択が大切です。
+                        </p>
+                    </div>
+                </div>
+                <!-- 予算 -->
+                <div class="card text-center p-8 flex flex-col">
+                    <div class="text-5xl mb-4">💰</div>
+                    <h3 class="text-xl font-bold mb-2">予算と維持費から考える</h3>
+                    <p class="text-gray-600">初期費用を抑えたいなら電子ピアノ、長期的な資産と考えたいならアコースティックピアノ。</p>
+                </div>
+                <!-- 学習段階 -->
+                <div class="card text-center p-8 flex flex-col">
+                    <div class="text-5xl mb-4">🏃‍♂️</div>
+                    <h3 class="text-xl font-bold mb-2">子どもの学習段階から考える</h3>
+                    <p class="text-gray-600">初心者や趣味なら電子ピアノ、本格的に学ぶ・コンクール志望ならアコースティックピアノも視野に。</p>
+                    <div class="mt-auto pt-4 border-t border-gray-200 mt-4">
+                        <p class="text-gray-500 text-sm italic">
+                            <span class="font-bold not-italic text-base">🚲 たとえるなら…</span><br>
+                            「補助輪つきの自転車」と「ロードバイク」。最初は安全に。本格的に挑戦するなら、道具も変わっていきます。
+                        </p>
+                    </div>
+                </div>
+            </div>
+             <div class="quote mt-12 p-4 rounded-lg text-center">
+                <p class="font-bold">👨‍👩‍👧 保護者の声</p>
+                <p class="text-gray-700 italic max-w-2xl mx-auto">「続くか分からなかったので電子から始めました。でも、娘が3年たっても毎日弾いている姿を見て、“次は本物を”と思うようになりました。」</p>
+            </div>
+        </section>
+
+        <!-- 第4章 活用事例とリアルな声 -->
+        <section class="mb-20 md:mb-32 fade-in-section">
+            <div class="relative">
+                <!-- 発表会のステージ画像 -->
+                <img src="images/AdobeStock_445655841.jpeg" alt="発表会で、大きなグランドピアノに一人で向かう子どもの背中を見て涙する親" class="w-full h-80 object-cover rounded-2xl">
+                <div class="absolute inset-0 bg-black bg-opacity-50 rounded-2xl flex items-center justify-center">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white text-center p-4">第4章：活用事例とリアルな声</h2>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-bold">🎧 電子ピアノ</h3>
+                    <div class="quote p-4 rounded-lg"><strong>保護者:</strong> 「集合住宅だから安心。録音で“ここ違う”と自分で直せるようになった」</div>
+                    <div class="quote p-4 rounded-lg"><strong>生徒:</strong> 「オーケストラ音で弾くと一人で合奏してるみたいで楽しい！」</div>
+                    <div class="quote p-4 rounded-lg"><strong>先生:</strong> 「導入期の子には楽しく続けるきっかけになる」</div>
+                </div>
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-bold">🎹 アコースティックピアノ</h3>
+                    <div class="quote p-4 rounded-lg"><strong>保護者:</strong> 「耳が育つ時期だからと中古アップライトを選んだ。子どもが音で感情を表現する姿に感動」</div>
+                    <div class="quote p-4 rounded-lg"><strong>生徒:</strong> 「弾き方で音が変わるのが面白い。ペダルで部屋全体に音が広がるのが好き」</div>
+                    <div class="quote p-4 rounded-lg"><strong>先生:</strong> 「同じ打鍵でも角度や速さで音が変わる。この感覚はアコースティックでしか伝えられない」</div>
+                </div>
+            </div>
+            <!-- 発表会での違い -->
+            <div class="analogy-box mt-12 p-6 rounded-lg fade-in-section">
+                <h4 class="text-xl font-bold mb-2 text-center">発表会・コンクールでの違い</h4>
+                <ul class="list-disc list-inside space-y-2 max-w-3xl mx-auto">
+                    <li><strong class="text-blue-500">電子ピアノユーザーの声：</strong>「本番でグランドピアノを弾いたとき、鍵盤が重くて音が大きくて驚いた」という感想も。</li>
+                    <li><strong class="text-orange-700">アコースティックユーザーの声：</strong>普段から表現力を磨いているため、違う楽器でも対応しやすい傾向があります。</li>
+                </ul>
+                <p class="text-center mt-4 text-gray-700">演奏後の笑顔は、練習の日々を支えてくれたピアノそのものへの感謝に変わります。</p>
+            </div>
+        </section>
+
+        <!-- 第5章 理想的な選び方 -->
+        <section class="bg-white rounded-2xl shadow-lg p-8 md:p-12 mb-20 md:mb-32 fade-in-section">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-800">第5章：理想的な選び方</h2>
+                    <p class="mb-4">電子ピアノには「練習を継続しやすい便利さ」、アコースティックピアノには「本物の表現力と耳を育てる力」があります。<br>もしご家庭の環境やご予算に制約がないのであれば、両方をじっくり体感した上で、わが家に合う一台を選ばれることをおすすめします。</p>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li>楽器店で<strong class="text-[#A0522D]">「同じ曲を電子とアコースティックで弾き比べる」</strong></li>
+                        <li>レッスンや体験会で<strong class="text-[#A0522D]">「子どもがどちらをより楽しそうに弾くか」</strong>を見る</li>
+                    </ul>
+                    <p class="mt-4">その経験を通して、きっと「わが子にとっての最高のピアノ」が見えてきます。</p>
+                </div>
+                <div>
+                    <!-- 楽器店で弾き比べる親子の画像 -->
+                    <img src="images/honten.jpg"お店で親子が電子ピアノとアコースティックピアノを弾き比べるシーン" class="rounded-lg shadow-md w-full">
+                </div>
+            </div>
+        </section>
+        
+        <!-- おわりに -->
+        <section class="text-center max-w-4xl mx-auto fade-in-section">
+            <!-- 家族とピアノの画像 -->
+            <img src="images/AdobeStock_1178153748.jpeg" alt="家族で笑顔でピアノを囲んでいるラストシーン" class="rounded-xl shadow-lg w-full mb-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-800">おわりに</h2>
+            <p class="text-lg mb-4">最高のピアノとは、モデルや価格で決まるものではありません。<br><strong class="text-2xl text-[#A0522D] block my-4">お子さまが心から楽しみ、<br>家庭の暮らしと調和し、<br>家族の思い出を育ててくれる一台です。</strong></p>
+            <p class="text-lg">迷ったときはぜひ、両方のピアノを弾き比べ、先生や専門家に相談し、そしてお子さまの<strong class="underline decoration-wavy decoration-[#A0522D]">「弾いていて楽しい！」</strong>という気持ちを大切にしてください。<br>その選択が、未来へ続く音楽の道を支える最良の一歩となるでしょう。</p>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-gray-800 text-white text-center p-8 mt-16">
+        <p>&copy; 2024 ピアノ選びのガイド. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // スクロールに応じたフェードインアニメーション
+        const sections = document.querySelectorAll('.fade-in-section');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                }
+            });
+        }, {
+            threshold: 0.1 // 10%見えたら発動
+        });
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
